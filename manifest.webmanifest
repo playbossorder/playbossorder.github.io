@@ -1,0 +1,28 @@
+{
+ "name": "Boss, Satu!",
+ "short_name": "Boss, Satu!",
+ "description": "Run a mamak shop at night and a satay stall at the beach. Pull teh tarik, flip roti, keep the regulars happy, and serve the hungry ghosts.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#1a1224",
+ "theme_color": "#1a1224",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
