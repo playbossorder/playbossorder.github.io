@@ -1,13 +1,14 @@
-# Boss, Satu!
+# Boss Order
 
-A Malaysian food stall game in 2.5D pixel art. Play it in any phone or computer browser:
+A Malaysian food stall game in pixel art, for any phone or computer browser:
 
 **https://playbossorder.github.io/**
 
-Pull teh tarik, flip roti and serve the regulars before they lose patience. Run the mamak shop for 50 nights, then open a second stall at the beach with 50 days of satay, grilled fish and coconuts. There are delivery riders, football nights, power cuts, Ramadan nights, inspectors, cheeky monkeys and hungry ghosts from Malaysian folk tales. Buy upgrades, and decorate both shops the way you like.
+Start at a mamak shop, then open a beach stall, an ayam gepuk stall and a pasar malam stall, with 50 levels each. Pull teh tarik, flip roti, smash ayam gepuk and serve the regulars before they lose patience.
 
-- Phone: tap to cook and serve, hold and pull up for teh tarik.
+- Phone: tap to cook and serve. Teh tarik: hold and pull up. Apam balik: hold to pour, then let go.
 - Computer: mouse, or number keys to cook, Space for the hand games, F for the switch box, Esc to pause.
-- Progress is saved in your own browser. Nothing is sent anywhere.
+- After one visit with internet, the game also opens without it.
+- Your progress stays in your own browser. The game counts visits with GoatCounter, without cookies or names. Privacy in the menu says more.
 
 `index.html` is the whole game in one built file. Font: Pixelify Sans (SIL Open Font License). 3D: three.js (MIT). See `LICENCES.txt`.

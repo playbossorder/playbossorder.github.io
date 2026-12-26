@@ -122,6 +122,7 @@ THE SOFTWARE.
 ----------------------------------------
 Sounds
 
-The goal crowd and the goal commentator are computer-made voices from Kokoro-82M (https://huggingface.co/hexgrad/Kokoro-82M), Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0). No real person or broadcast was recorded.
+The goal crowd is made of computer-made voices from Kokoro-82M (https://huggingface.co/hexgrad/Kokoro-82M), Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0).
+The goal commentator is a computer-made voice from Google Gemini. No real person or broadcast was recorded.
 Hand claps and drum in the crowd: Versilian Community Sample Library (https://github.com/sgossner/VCSL), CC0 1.0 (public domain).
 The motorbike horn and all other sounds and music are made in code for this game.

@@ -1,7 +1,7 @@
 {
- "name": "Boss, Satu!",
- "short_name": "Boss, Satu!",
- "description": "Run a mamak shop at night and a satay stall at the beach. Pull teh tarik, flip roti, keep the regulars happy, and serve the hungry ghosts.",
+ "name": "Boss Order",
+ "short_name": "Boss Order",
+ "description": "Run a mamak shop, a beach stall, an ayam gepuk stall and a pasar malam stall. Pull teh tarik, flip roti, smash ayam gepuk, keep the regulars happy, and serve the hungry ghosts.",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
@@ -19,7 +19,7 @@
    "type": "image/png"
   },
   {
-   "src": "icon-512.png",
+   "src": "icon-maskable.png",
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "maskable"
