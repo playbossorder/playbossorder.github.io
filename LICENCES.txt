@@ -123,6 +123,40 @@ THE SOFTWARE.
 Sounds
 
 The goal crowd is made of computer-made voices from Kokoro-82M (https://huggingface.co/hexgrad/Kokoro-82M), Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0).
-The goal commentator is a computer-made voice from Google Gemini. No real person or broadcast was recorded.
+The goal commentator is a computer-made voice from Google Gemini. It is no real person or broadcast.
 Hand claps and drum in the crowd: Versilian Community Sample Library (https://github.com/sgossner/VCSL), CC0 1.0 (public domain).
-The motorbike horn and all other sounds and music are made in code for this game.
+The voices of customers, riders and helpers are computer-made, from Google Gemini.
+The music, the bells and the drums are made in code for this game.
+
+The recordings of cooking, plates, coins, streets, crowds, animals and weather are all CC0 1.0 (public domain, https://creativecommons.org/publicdomain/zero/1.0/). They were cut, evened out and squeezed for this game:
+- Frying in a pan #2, by Joseph Sardin, BigSoundBank: https://bigsoundbank.com/s0144.html
+- Cutting Board, Zucchini #3, by Joseph Sardin, BigSoundBank: https://bigsoundbank.com/s2070.html
+- Bus horn, by Joseph Sardin & Axeline T., BigSoundBank: https://bigsoundbank.com/s3594.html
+- Bleating Goat #1, by Denis Chardonnet, BigSoundBank: https://bigsoundbank.com/s0279.html
+- People talking outside #2, by Joseph Sardin, BigSoundBank: https://bigsoundbank.com/s2969.html
+- deep fryer, by ursenfuns: https://freesound.org/people/ursenfuns/sounds/440587/
+- kitchen restaurant fries deep fryer basket pickup, by kyles: https://freesound.org/people/kyles/sounds/637625/
+- Cash Register Purchase, by Zott820: https://freesound.org/people/Zott820/sounds/209578/
+- coin,flip,toss,ring,metal,flick,catch, by sorce: https://freesound.org/people/sorce/sounds/425130/
+- receipt printing, by 13F_Panska_Tlolkova_Matilda: https://freesound.org/people/13F_Panska_Tlolkova_Matilda/sounds/378331/
+- Pouring Into Glass, by Swoboman87: https://freesound.org/people/Swoboman87/sounds/108451/
+- Scooter drive by, by nickpursehouse: https://freesound.org/people/nickpursehouse/sounds/509522/
+- honk2, by genel: https://freesound.org/people/genel/sounds/178402/
+- car-horn, by krissyeliot: https://freesound.org/people/krissyeliot/sounds/125520/
+- ship horn, by monotraum: https://freesound.org/people/monotraum/sounds/208714/
+- metal whistle, by strongbot: https://freesound.org/people/strongbot/sounds/568995/
+- Cat purr, by Trautwein: https://freesound.org/people/Trautwein/sounds/260881/
+- Crows_02, by Q.K.: https://freesound.org/people/Q.K./sounds/56234/
+- G12-23-Gibbons Hooting, by craigsmith: https://freesound.org/people/craigsmith/sounds/437955/
+- Seagull on beach, by squashy555: https://freesound.org/people/squashy555/sounds/353416/
+- Mortar and pestle, by OlyveBone: https://freesound.org/people/OlyveBone/sounds/486995/
+- Gentle ocean waves fizzing bubbles 2, by jackmichaelking: https://freesound.org/people/jackmichaelking/sounds/610325/
+- winter wind 01a, by klangfabrik: https://freesound.org/people/klangfabrik/sounds/117504/
+- AMB_M_City_Rain_Light, by conleec: https://freesound.org/people/conleec/sounds/171980/
+- Diesel Truck Idling Front, by ibirdfilm: https://freesound.org/people/ibirdfilm/sounds/128160/
+- Cafe ambience, good walla; Busy restaurant or bar walla, by SSE Library: AMBIENCE (USC Cinema, Sunset Editorial): https://archive.org/details/SSE_Library_AMBIENCE
+- Traffic, Cars, Trucks, Buses, Motorcycle, by Nicholas A. Judy, The Designer's Choice UCS Collection: https://archive.org/details/Designers-Choice-Collection-Ambiences
+- chop, knifeSlice, metalPot, handleCoins, cloth, by Kenney, RPG Audio: https://kenney.nl/assets/rpg-audio
+- impactPlate, impactGlass, impactWood, by Kenney, Impact Sounds: https://kenney.nl/assets/impact-sounds
+- Ceramic Bowl, Silverware, Crinkle Plastic, by Ben Burnes, Retail Therapy: https://ben-burnes.gumroad.com/l/bb_retail
+- Large Fan, by Ben Burnes, Fans and Drones: https://gumroad.com/ben_burnes
